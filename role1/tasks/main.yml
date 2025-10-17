@@ -1,0 +1,4 @@
+---
+# tasks file for role1
+- import_tasks: httpd-install.yml
+- import_tasks: httpd-config.yml
